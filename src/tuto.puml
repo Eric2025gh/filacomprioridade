@@ -1,0 +1,26 @@
+@startuml
+class Chamado{
++ string solicitante
++ string descricao
+- boolean status
+
++ void setStatus(boolean novo)
+
+}
+
+class Repositorio{
+- Chamado[] chamados
+
++ void adicionarChamado(Chamado novo)
++ Chamado[] listarChamados()
++ void atualizarChmado(Chamado chamado)
+
+
+}
+
+
+
+
+Chamado *-- Repositorio
+
+@enduml

@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const filaComPrioridade_1 = require("./filaComPrioridade");
+let x;
+x = new filaComPrioridade_1.FilaComPrioridade(10);
+x.adicionarPaciente("roberto", 1);
+x.adicionarPaciente("mario", 4);
+x.adicionarPaciente("priscila", 2);
+x.adicionarPaciente("junior", 2);
+x.adicionarPaciente("mauro", 5);
